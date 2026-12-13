@@ -58,7 +58,7 @@
   "sensorID": "FortressSensor",
   "strength": "HARD",
   "structureModel": [
-   "stwpfcan.pie"
+   "stwpfcan-short.pie"
   ],
   "thermal": 8,
   "type": "FORTRESS",
@@ -81,7 +81,7 @@
   "sensorID": "FortressSensor",
   "strength": "HARD",
   "structureModel": [
-   "stwpfcan.pie"
+   "stwpfcan-short.pie"
   ],
   "thermal": 8,
   "type": "FORTRESS",
@@ -173,7 +173,7 @@
   "sensorID": "FortressSensor",
   "strength": "HARD",
   "structureModel": [
-   "stwpfcan.pie"
+   "stwpfcan-short.pie"
   ],
   "thermal": 8,
   "type": "FORTRESS",
