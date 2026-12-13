@@ -159,7 +159,7 @@
   ],
   "width": 2
  },
- "X-Super-MRP": {
+ "X-Super-MiniPod": {
   "armour": 8,
   "breadth": 2,
   "buildPoints": 650,
@@ -167,8 +167,8 @@
   "combinesWithWall": true,
   "height": 2,
   "hitpoints": 1600,
-  "id": "X-Super-MRP",
-  "name": "Large Rocket Pod Fortress",
+  "id": "X-Super-MiniPod",
+  "name": "Mini-Rocket Pod Fortress",
   "resistance": 100,
   "sensorID": "FortressSensor",
   "strength": "HARD",
@@ -178,7 +178,7 @@
   "thermal": 8,
   "type": "FORTRESS",
   "weapons": [
-   "MRP-Super"
+   "MiniPod-Super"
   ],
   "width": 2
  },

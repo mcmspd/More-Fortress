@@ -91,21 +91,22 @@
   ],
   "statID": "X-Super-RIM116"
  },
- "R-Defense-Super-MRP": {
+ "R-Defense-Super-MiniPod": {
   "iconID": "IMAGE_RES_DEFENCE",
-  "id": "R-Defense-Super-MRP",
-  "name": "Large Rocket Pod Fortress",
+  "id": "R-Defense-Super-MiniPod",
+  "name": "Mini-Rocket Pod Fortress",
   "requiredResearch": [
    "R-Wpn-Rocket05-MiniPod",
    "R-Defense-WallUpgrade03",
-   "R-Wpn-Rocket-Damage03"
+   "R-Wpn-Rocket-Damage03",
+   "R-Wpn-Rocket-Accuracy01"
   ],
   "researchPoints": 3200,
   "researchPower": 150,
   "resultStructures": [
-   "X-Super-MRP"
+   "X-Super-MiniPod"
   ],
-  "statID": "X-Super-MRP"
+  "statID": "X-Super-MiniPod"
  },
  "R-Defense-Super-Laser": {
   "iconID": "IMAGE_RES_DEFENCE",
