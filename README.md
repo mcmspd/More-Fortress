@@ -16,24 +16,23 @@ the 3x3 Cannon Fortress is the exception. The Large Wall is a gunless 2x2 block.
 MRT = Minimum Research Time from `research_time.py` (clean No Bases start,
 1 fully-moduled lab, power cost ignored). Blocks below ordered by ascending MRT.
 
-Large Rocket Pod Fortress:
+Mini-Rocket Pod Fortress:
 
-![Large Rocket Pod Fortress](Pictures/LRP_FORT.png)
+![Mini-Rocket Pod Fortress](Pictures/MRP_FORT.png)
 
 - List of Required Researches:
   - Mini-Rocket Pod (`R-Wpn-Rocket05-MiniPod`)
   - Improved Hardcrete Mk3 (`R-Defense-WallUpgrade03`)
   - HE Rockets Mk3 (`R-Wpn-Rocket-Damage03`)
+  - Stabilized Rockets (`R-Wpn-Rocket-Accuracy01`)
 - MRT: 10:39
 - Build Power: 750
 - Build Points: 650
 - Weapon:
-- Name: Large-Rocket-Pod
+- Name: Mini-Rocket-Pod
 - Range: 5-10 tiles
-- ROF: 171/min
-- Damage: 40 (114/s)
-- Salvo: 20 Rounds
-- Salvo Damage: 800
+- ROF: 200/min
+- Damage: 45 (150/s)
 - Damage Type: Kinetic
 - Damage Mod: Anti-Tank
 - Splash: no
