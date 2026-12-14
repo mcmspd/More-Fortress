@@ -18,7 +18,7 @@ MRT = Minimum Research Time from `research_time.py` (clean No Bases start,
 
 Mini-Rocket Pod Fortress:
 
-![Mini-Rocket Pod Fortress](Pictures/MRP_FORT.png)
+![Mini-Rocket Pod Fortress](Pictures/X-Super-MiniPod.png)
 
 - List of Required Researches:
   - Mini-Rocket Pod (`R-Wpn-Rocket05-MiniPod`)
@@ -43,7 +43,7 @@ Mini-Rocket Pod Fortress:
 
 ATGM Emplacement:
 
-![ATGM Emplacement](Pictures/ATGM_Emplacement.png)
+![ATGM Emplacement](Pictures/Emplacement-ATGM.png)
 
 - List of Required Researches:
   - Anti-Tank Guided Missile Launcher (`R-Wpn-Rocket-ATGM`)
@@ -66,7 +66,7 @@ ATGM Emplacement:
 
 Flamer Fortress:
 
-![Flamer Fortress](Pictures/FLAM_FORT.png)
+![Flamer Fortress](Pictures/X-Super-Flame.png)
 
 - List of Required Researches:
   - Heavy Flamer - Inferno (`R-Wpn-Flame2`)
@@ -88,7 +88,7 @@ Flamer Fortress:
 
 Assault Gun Fortress:
 
-![Assault Gun Fortress](Pictures/AG_FORT.png)
+![Assault Gun Fortress](Pictures/X-Super-AG.png)
 
 - List of Required Researches:
   - Assault Gun (`R-Wpn-MG4`)
@@ -110,7 +110,7 @@ Assault Gun Fortress:
 
 Large Wall:
 
-![Large Wall](Pictures/L_Wall.png)
+![Large Wall](Pictures/X-Large-Wall.png)
 
 - List of Required Researches:
   - Supercrete Mk2 (`R-Defense-WallUpgrade05`)
@@ -121,7 +121,7 @@ Large Wall:
 
 Mortar Fortress:
 
-![Mortar Fortress](Pictures/Mort_FORT.png)
+![Mortar Fortress](Pictures/X-Super-Mortar.png)
 
 - List of Required Researches:
   - Supercrete Mk2 (`R-Defense-WallUpgrade05`)
@@ -144,6 +144,8 @@ Mortar Fortress:
 - Note: Radar-Assisted Mortar Targeting (`R-Wpn-Mortar-Acc04`) adds another 10% accuracy after Target Acquisition shells
 
 Large Sunburst Array Fortress:
+
+![Large Sunburst Array Fortress](Pictures/X-Super-Sunburst.png)
 
 - List of Required Researches:
   - Sunburst AA Rocket Array (`R-Wpn-Sunburst`)
@@ -170,7 +172,7 @@ Large Sunburst Array Fortress:
 
 AA Flak Fortress:
 
-![AA Flak Fortress](Pictures/AA_FLAK_FORT.png)
+![AA Flak Fortress](Pictures/X-Super-AA.png)
 
 - List of Required Researches:
   - AA Tornado Flak Cannon (`R-Wpn-AAGun02`)
@@ -194,7 +196,7 @@ AA Flak Fortress:
 
 Plasma Cannon Fortress:
 
-![Plasma Cannon Fortress](Pictures/PC_FORT.png)
+![Plasma Cannon Fortress](Pictures/X-Super-Plasma.png)
 
 - List of Required Researches:
   - Plasma Cannon (`R-Wpn-PlasmaCannon`)
@@ -218,7 +220,7 @@ Plasma Cannon Fortress:
 
 Laser Fortress:
 
-![Laser Fortress](Pictures/LAS_FORT.png)
+![Laser Fortress](Pictures/X-Super-Laser.png)
 
 - List of Required Researches:
   - Pulse Laser (`R-Wpn-Laser02`)
@@ -243,7 +245,7 @@ Laser Fortress:
 
 Wide-Spectrum Sensor Fortress:
 
-![Wide-Spectrum Sensor Fortress](Pictures/WideSpec_FORT.png)
+![Wide-Spectrum Sensor Fortress](Pictures/X-Super-WideSpec.png)
 
 - List of Required Researches:
   - Wide Spectrum Sensor (`R-Sys-Sensor-WS`)
@@ -256,7 +258,7 @@ Wide-Spectrum Sensor Fortress:
 
 M1299 Howitzer Fortress:
 
-![M1299 Howitzer Fortress](Pictures/H_FORT.png)
+![M1299 Howitzer Fortress](Pictures/X-Super-Howitzer.png)
 
 - List of Required Researches:
   - HEAP Howitzer Shells (`R-Wpn-Howitzer-Damage04`)
@@ -279,7 +281,7 @@ M1299 Howitzer Fortress:
 
 Nexus Link Fortress:
 
-![Nexus Link Fortress](Pictures/NLINK_FORT.png)
+![Nexus Link Fortress](Pictures/X-Super-Nexus.png)
 
 - List of Required Researches:
   - Nexus Link Turret (`R-Sys-SpyTurret`)
@@ -302,7 +304,7 @@ Nexus Link Fortress:
 
 3x3 Cannon Fortress (concept test):
 
-![3x3 Cannon Fortress](Pictures/3x3Can_FORT.png)
+![3x3 Cannon Fortress](Pictures/X-Super-Cannon3x.png)
 
 - List of Required Researches:
   - Plascrete Mk2 (`R-Defense-WallUpgrade08`)
@@ -326,7 +328,7 @@ Nexus Link Fortress:
 
 Super RIM-116 AA Fortress:
 
-![Super RIM-116 AA Fortress](Pictures/RIM116_FORT.png)
+![Super RIM-116 AA Fortress](Pictures/X-Super-RIM116.png)
 
 - List of Required Researches:
   - Avenger SAM (`R-Wpn-Missile-LtSAM`)
