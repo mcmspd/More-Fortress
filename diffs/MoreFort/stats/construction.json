@@ -1,7 +1,7 @@
 {
-  "HvyEngrConstruct": {
-    "id": "HvyEngrConstruct",
-    "name": "Heavy Engineering Construct Arm",
+  "HvyConstConstruct": {
+   "id": "HvyConstConstruct",
+   "name": "Heavy Constructor",
     "location": "TURRET",
     "droidType": "DROID_CONSTRUCT",
     "model": "trlcon-1.5x.pie",

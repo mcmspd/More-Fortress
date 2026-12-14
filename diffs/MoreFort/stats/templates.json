@@ -1,10 +1,10 @@
 {
-  "HvyEngrTruck": {
-    "id": "HvyEngrTruck",
-    "name": "Heavy Engineering Truck",
+  "HvyConstTruck": {
+   "id": "HvyConstTruck",
+   "name": "Heavy Construction Truck",
     "body": "ScavTruckBody",
     "propulsion": "wheeled01",
-    "construct": "HvyEngrConstruct",
+    "construct": "HvyConstConstruct",
     "type": "CONSTRUCT"
   }
 }

@@ -123,10 +123,10 @@
   ],
   "statID": "X-Super-Laser"
  },
- "R-Defense-HvyEngrTruck": {
+ "R-Defense-HvyConstTruck": {
   "iconID": "IMAGE_RES_DEFENCE",
-  "id": "R-Defense-HvyEngrTruck",
-  "name": "Heavy Engineering Truck",
+  "id": "R-Defense-HvyConstTruck",
+  "name": "Heavy Construction Truck",
   "requiredResearch": [
    "R-Sys-Spade1Mk1",
    "R-Sys-MobileRepairTurretHvy",
@@ -135,9 +135,9 @@
   "researchPoints": 4000,
   "researchPower": 200,
   "resultComponents": [
-   "HvyEngrConstruct"
+   "HvyConstConstruct"
   ],
-  "statID": "HvyEngrConstruct"
+  "statID": "HvyConstConstruct"
  },
  "R-Defense-WallUpgrade13": {
   "category": "Wall",
@@ -147,7 +147,7 @@
   "name": "Ultra-High Performance Concrete",
   "requiredResearch": [
    "R-Defense-WallUpgrade12",
-   "R-Defense-HvyEngrTruck"
+   "R-Defense-HvyConstTruck"
   ],
   "researchPoints": 65535,
   "researchPower": 4500,
