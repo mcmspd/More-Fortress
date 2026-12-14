@@ -437,7 +437,8 @@ def check_research(research, structures, weapons, constructions, base):
     for key, o in research.items():
         if not isinstance(o, dict):
             continue
-        if not any(k in o for k in ("resultStructures", "resultComponents", "results")):
+        if not any(k in o for k in ("resultStructures", "resultComponents", "results",
+                                    "redStructures", "redComponents")):
             warn(f"research.{key}: no result* field, does nothing")
         # Engine caps these at UWORD_MAX (uint16). loadResearch() returns false
         # above the cap, which aborts the whole RES/WRF parse and makes the game
@@ -476,6 +477,13 @@ def check_research(research, structures, weapons, constructions, base):
         for c in o.get("redComponents", []) + o.get("redStructures", []):
             if c == "":
                 err(f"research.{key}: red* entry must never be empty string")
+        if base is not None and base.available:
+            for s in o.get("redStructures", []):
+                if s and s not in structures and s not in base.structure_ids:
+                    err(f"research.{key}.redStructures: {s!r} not in diff nor base @{base.ref}")
+            for c in o.get("redComponents", []):
+                if c and c not in weapons and c not in mod_components and c not in base_components:
+                    err(f"research.{key}.redComponents: {c!r} not in diff nor base @{base.ref}")
         if "msgName" in o:
             if o["msgName"] in base_msgs:
                 err(f"research.{key}.msgName: {o['msgName']!r} collides with base")

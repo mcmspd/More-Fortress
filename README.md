@@ -39,6 +39,7 @@ Mini-Rocket Pod Fortress:
 - Radius Damage: No
 - Burn: no
 - Burn Damage: No
+- Note: Becomes redundant once the stock Heavy Rocket Bastion is researched
 
 ATGM Emplacement:
 
@@ -213,6 +214,7 @@ Plasma Cannon Fortress:
 - Radius Damage: 400 damage / 5 Tiles
 - Burn: 3 tiles for 5 seconds
 - Burn Damage: 125 damage
+- Note: Makes the Flamer Fortress (`X-Super-Flame`) redundant once researched
 
 Laser Fortress:
 
@@ -237,6 +239,7 @@ Laser Fortress:
 - Radius Damage: No
 - Burn: no
 - Burn Damage: No
+- Note: Makes the Assault Gun Fortress (`X-Super-AG`) redundant once researched
 
 Wide-Spectrum Sensor Fortress:
 
@@ -272,6 +275,7 @@ M1299 Howitzer Fortress:
 - Radius Damage: 1400 damage / 4 Tiles
 - Burn: 4 tiles for 2.5 seconds
 - Burn Damage: 1 damage
+- Note: Makes the Mortar Fortress (`X-Super-Mortar`) redundant once researched
 
 Nexus Link Fortress:
 
@@ -318,6 +322,7 @@ Nexus Link Fortress:
 - Radius Damage: 520 damage / 5 Tiles
 - Burn: 5 tiles for 3 seconds
 - Burn Damage: 1 damage
+- Note: Makes the stock Cannon Fortress (`X-Super-Cannon`) redundant once researched
 
 Super RIM-116 AA Fortress:
 
@@ -345,6 +350,7 @@ Super RIM-116 AA Fortress:
 - Radius Damage: 100 damage / 0.5 Tiles
 - Burn: no
 - Burn Damage: No
+- Note: Makes the Large Sunburst Array Fortress (`X-Super-Sunburst`) redundant once researched
 
 ## Research upgrades
 

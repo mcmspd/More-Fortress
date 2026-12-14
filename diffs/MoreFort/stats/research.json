@@ -71,7 +71,10 @@
   "resultStructures": [
    "X-Super-Howitzer"
   ],
-  "statID": "X-Super-Howitzer"
+  "statID": "X-Super-Howitzer",
+  "redStructures": [
+   "X-Super-Mortar"
+  ]
  },
  "R-Defense-Super-RIM116": {
   "iconID": "IMAGE_RES_DEFENCE",
@@ -89,7 +92,10 @@
   "resultStructures": [
    "X-Super-RIM116"
   ],
-  "statID": "X-Super-RIM116"
+  "statID": "X-Super-RIM116",
+  "redStructures": [
+   "X-Super-Sunburst"
+  ]
  },
  "R-Defense-Super-MiniPod": {
   "iconID": "IMAGE_RES_DEFENCE",
@@ -108,6 +114,13 @@
   ],
   "statID": "X-Super-MiniPod"
  },
+ "R-Defense-Super-Rocket": {
+  "id": "R-Defense-Super-Rocket",
+  "name": "Heavy Rocket Bastion",
+  "redStructures": [
+   "X-Super-MiniPod"
+  ]
+ },
  "R-Defense-Super-Laser": {
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-Laser",
@@ -121,7 +134,10 @@
   "resultStructures": [
    "X-Super-Laser"
   ],
-  "statID": "X-Super-Laser"
+  "statID": "X-Super-Laser",
+  "redStructures": [
+   "X-Super-AG"
+  ]
  },
  "R-Defense-HvyConstTruck": {
   "iconID": "IMAGE_RES_DEFENCE",
@@ -284,7 +300,10 @@
   "resultStructures": [
    "X-Super-Cannon3x"
   ],
-  "statID": "X-Super-Cannon3x"
+  "statID": "X-Super-Cannon3x",
+  "redStructures": [
+   "X-Super-Cannon"
+  ]
  },
  "R-Defense-LargeWall": {
   "iconID": "IMAGE_RES_DEFENCE",
@@ -314,7 +333,10 @@
   "resultStructures": [
    "X-Super-Plasma"
   ],
-  "statID": "X-Super-Plasma"
+  "statID": "X-Super-Plasma",
+  "redStructures": [
+   "X-Super-Flame"
+  ]
  },
  "R-Wpn-Mortar-Acc04": {
   "category": "Mortar Accuracy",
