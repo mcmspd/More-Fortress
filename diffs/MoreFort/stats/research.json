@@ -381,5 +381,27 @@
    "X-Super-Sunburst"
   ],
   "statID": "X-Super-Sunburst"
+ },
+ "R-Defense-Super-ATGMER": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-ATGMER",
+  "name": "ATGM-ER Fortress",
+  "requiredResearch": [
+   "R-Wpn-Rocket-ATGM",
+   "R-Defense-WallUpgrade05",
+   "R-Wpn-Missile2A-T",
+   "R-Wpn-Missile-Accuracy01",
+   "R-Sys-Sensor-Upgrade03"
+  ],
+  "researchPoints": 24000,
+  "researchPower": 750,
+  "resultStructures": [
+   "X-Super-ATGMER"
+  ],
+  "statID": "X-Super-ATGMER",
+  "redStructures": [
+   "X-Super-Rocket",
+   "X-Super-MiniPod"
+  ]
  }
 }

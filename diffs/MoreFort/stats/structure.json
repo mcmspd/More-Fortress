@@ -343,5 +343,28 @@
    "SunburstSuper"
   ],
   "width": 2
+ },
+ "X-Super-ATGMER": {
+  "armour": 15,
+  "breadth": 2,
+  "buildPoints": 2000,
+  "buildPower": 1250,
+  "combinesWithWall": true,
+  "height": 2,
+  "hitpoints": 3200,
+  "id": "X-Super-ATGMER",
+  "name": "ATGM-ER Fortress",
+  "resistance": 100,
+  "sensorID": "FortressSensor",
+  "strength": "HARD",
+  "structureModel": [
+   "stwpfcan.pie"
+  ],
+  "thermal": 15,
+  "type": "FORTRESS",
+  "weapons": [
+   "ATGMERSuper"
+  ],
+  "width": 2
  }
 }

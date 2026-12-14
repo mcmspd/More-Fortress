@@ -354,6 +354,32 @@ Super RIM-116 AA Fortress:
 - Burn Damage: No
 - Note: Makes the Large Sunburst Array Fortress (`X-Super-Sunburst`) redundant once researched
 
+ATGM-ER Fortress:
+
+- List of Required Researches:
+  - Anti-Tank Guided Missile (ATGM) (`R-Wpn-Rocket-ATGM`)
+  - Supercrete Mk2 (`R-Defense-WallUpgrade05`)
+  - Scourge Missile (`R-Wpn-Missile2A-T`)
+  - Target Prediction Missiles (`R-Wpn-Missile-Accuracy01`)
+  - Sensor Upgrade Mk3 (`R-Sys-Sensor-Upgrade03`)
+- MRT: 42:16
+- Build Power: 1250
+- Build Points: 2000
+- Weapon:
+- Name: ATGM-ER
+- Range: 4-64 tiles
+- ROF: 44.4/min
+- Damage: 250 (185.2/s)
+- Salvo: 12 Rounds
+- Salvo Damage: 3000
+- Damage Type: Kinetic
+- Damage Mod: Anti-Tank
+- Splash: no
+- Radius Damage: No
+- Burn: no
+- Burn Damage: No
+- Note: Makes the stock Heavy Rocket Bastion (`X-Super-Rocket`) and the Mini-Rocket Pod Fortress (`X-Super-MiniPod`) redundant once researched
+
 ## Research upgrades
 
 Ultra-High Performance Concrete, Carbon-Fibre Reinforced Concrete and
